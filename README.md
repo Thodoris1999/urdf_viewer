@@ -1,6 +1,6 @@
 # ocrb
 
-A minimal GUI for visualizing URDFs, built on the [bolt](https://github.com/Thodoris1999/bolt) rendering library (GLFW + OpenGL backend).
+A minimal GUI for visualizing URDFs with controls to play with joint values, built on the [bolt](https://github.com/Thodoris1999/bolt) rendering library (GLFW + OpenGL backend).
 
 ## System dependencies
 
